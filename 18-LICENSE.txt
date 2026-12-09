@@ -1,0 +1,8 @@
+Copyright (c) 2026 Nova Inclusive. All rights reserved.
+
+This software and its source code are the property of Nova Inclusive.
+No permission is granted to copy, modify, merge, publish, distribute,
+sublicense or sell this software or any part of it, except as allowed
+by law or with the written permission of Nova Inclusive.
+
+The software is provided "as is", without warranty of any kind.
