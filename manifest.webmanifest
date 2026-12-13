@@ -1,7 +1,7 @@
 {
  "id": "./",
- "name": "Issuetrail",
- "short_name": "Issuetrail",
+ "name": "Issue Trail",
+ "short_name": "Issue Trail",
  "description": "Bug and accessibility issue tracker for websites, apps and documents. Your data stays on your device.",
  "start_url": "./",
  "scope": "./",
