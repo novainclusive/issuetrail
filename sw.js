@@ -2,7 +2,7 @@
 // Pages are fetched from the network first so a new index.html is picked up as soon as you are online.
 // Other apps share this origin (novainclusive.github.io), so this worker only touches its own caches and its own folder.
 const PREFIX = 'issuetrail-';
-const CACHE = PREFIX + 'v4.40';
+const CACHE = PREFIX + 'v4.41';
 const FILES = ['./', './index.html', './manifest.webmanifest'];
 
 self.addEventListener('install', event => {
