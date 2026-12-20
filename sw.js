@@ -2,7 +2,7 @@
 // Pages are fetched from the network first so a new index.html is picked up as soon as you are online.
 // Other apps share this origin (novainclusive.github.io), so this worker only touches its own caches and its own folder.
 const PREFIX = 'issuetrail-';
-const VERSION = '4.48';
+const VERSION = '4.49';
 const CACHE = PREFIX + 'v' + VERSION;
 const FILES = [
   './',
